@@ -223,5 +223,5 @@ Universiti Teknologi Malaysia (UTM)
 
 
 
-LinkedIn: \*(https://www.linkedin.com/in/ismail-md-zani-4b169a395)\*
+LinkedIn: \*([https://www.linkedin.com/in/ismail-md-zani-4b169a395](https://www.linkedin.com/in/ismail-md-zani-4b169a395/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BBjKpmg6hRYOYln7ZIoMOnQ%3D%3D))\*
 
