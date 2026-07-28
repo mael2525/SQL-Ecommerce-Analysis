@@ -6,7 +6,7 @@
 
 
 
-This project analyzes the Brazilian E-commerce Public Dataset (Olist) using SQL to answer key business questions related to customer behavior, sales performance, product performance, and revenue trends. The analysis demonstrates practical SQL skills, including data aggregation, multi-table joins, and business insight generation.
+This project analyzes the Brazilian E-commerce Public Dataset (Olist) using SQL to answer key business questions related to customer behavior, sales performance, product performance and revenue trends. The analysis demonstrates practical SQL skills, including data aggregation, multi-table joins and business insight generation.
 
 
 
